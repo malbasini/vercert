@@ -22,9 +22,9 @@ public class MailService {
 
     @Value("${app.mail.enabled:false}")
     private boolean enabled;
-    @Value("${app.mail.from:support@app.vercert.org}")
+    @Value("${app.mail.from:support@vercert.org}")
     private String from;
-    @Value("${app.mail.support:support@app.vercert.org}")
+    @Value("${app.mail.support:support@vercert.org}")
     private String support;
 
     public MailService(JavaMailSender mailSender,
@@ -76,7 +76,7 @@ public class MailService {
             MimeMessage msg = mailSender.createMimeMessage();
             MimeMessageHelper helper = new MimeMessageHelper(msg, "UTF-8");
             helper.setTo(toEmail);
-            helper.setFrom("no-reply@app.vercert.org");
+            helper.setFrom("no-reply@vercert.org");
             helper.setSubject(subject);
             helper.setText(" ", true);
             // ✅ UNICO header corretto per template via SMTP

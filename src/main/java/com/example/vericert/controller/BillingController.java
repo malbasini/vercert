@@ -216,7 +216,7 @@ public class BillingController {
             // plan/cycle: prendili da tenant_settings o currentPlanView
             vars.put("plan_name", currentPlan.getPlanCode());
             vars.put("billing_cycle", currentPlan.getBillingCycle());
-            vars.put("portal_url", "https://app.vercert.org/");
+            vars.put("portal_url", "https://vercert.org/");
             vars.put("support_email", "support@vercert.org");
             vars.put("company_name", "VeriCert");
             vars.put("company_address", "…");

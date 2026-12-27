@@ -116,7 +116,7 @@ public class SignupService {
         p.setCompanyName(tenantName);
         p.setVatNumber("DA_COMPILARE");
         p.setCountry("IT");
-        p.setSupportEmail("support@app.vercert.org"); // o null
+        p.setSupportEmail("support@vercert.org"); // o null
         tenantProfileRepository.save(p);
     }
     protected void insertTenantSettingsAndTemplate(Tenant locked, User user) {
@@ -124,7 +124,7 @@ public class SignupService {
             TenantSettings t = new TenantSettings();
             t.setTenantId(locked.getId());
             t.setEmail(user.getEmail());
-            t.setJsonSettings("{\"profile\": {\"website\": \"https://www.acme.it\", \"displayName\": \"ACME Training S.r.l.\", \"contactEmail\": \"info@acme.it\"}, \"branding\": {\"logoUrl\": \"https://app.vercert.org/files/16/logo.png\", \"issuerName\": \"Dott. Mario Rossi\", \"issuerRole\": \"Direttore Formazione\", \"primaryColor\": \"#0d6efd\", \"defaultTemplateId\": 4, \"signatureImageUrl\": \"https://app.vercert.org/files/16/signature.png\"}}");
+            t.setJsonSettings("{\"profile\": {\"website\": \"https://www.acme.it\", \"displayName\": \"ACME Training S.r.l.\", \"contactEmail\": \"info@acme.it\"}, \"branding\": {\"logoUrl\": \"https://vercert.org/files/16/logo.png\", \"issuerName\": \"Dott. Mario Rossi\", \"issuerRole\": \"Direttore Formazione\", \"primaryColor\": \"#0d6efd\", \"defaultTemplateId\": 4, \"signatureImageUrl\": \"https://vercert.org/files/16/signature.png\"}}");
             t.setStatus(String.valueOf(Status.ACTIVE));
             t.setPlanCode("FREE");
             PlanDefinition pd = planDefinitionRepo.findByCode("FREE").orElseThrow();

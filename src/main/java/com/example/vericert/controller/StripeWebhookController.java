@@ -229,8 +229,8 @@ public class StripeWebhookController {
             vars.put("plan_name", finalPlanCode);
             vars.put("billing_cycle", finalBillingCycle);
             vars.put("subscription_id", subscriptionId);
-            vars.put("portal_url", "https://app.vercert.org/");
-            vars.put("support_email", "support@app.vercert.org");
+            vars.put("portal_url", "https://vercert.org/");
+            vars.put("support_email", "support@vercert.org");
             vars.put("company_name", "VeriCert");
             vars.put("company_address", "…");
             vars.putAll(grossToVat22Vars(grossCents));
@@ -362,7 +362,7 @@ public class StripeWebhookController {
             vars.put("payment_ref", invoice.getId());
             vars.put("subscription_id", subId);
             vars.put("paid_at", formatRome(paidAt));
-            vars.put("portal_url", "https://app.vercert.org/");
+            vars.put("portal_url", "https://vercert.org/");
             vars.put("support_email", "support@vercert.org");
             vars.put("company_name", "VeriCert");
             vars.put("company_address", "…");

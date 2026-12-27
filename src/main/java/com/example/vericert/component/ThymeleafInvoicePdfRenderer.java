@@ -64,7 +64,7 @@ public class ThymeleafInvoicePdfRenderer implements InvoicePdfRenderer {
                 : DateTimeFormatter.ofPattern("dd/MM/yyyy HH:mm", Locale.ITALY)
                 .withZone(ZONE)
                 .format(invoice.getIssuedAt());
-        String verifyUrl = "https://app.vercert.org.it/v/invoices/" + invoice.getPublicCode();
+        String verifyUrl = "https://vercert.org.it/v/invoices/" + invoice.getPublicCode();
         Function<Long, String> fmtMoney = (minor) -> formatEuroIT(minor);
         Map<String,Object> userVars = new HashMap<>();
         userVars.put("invoice", invoice);
